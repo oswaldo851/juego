@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">juego1</string>
+    <string name="Calabaza">calabaza</string>
+    <string name="Elote">elote</string>
+    <string name="Cebolla">cebolla</string>
+    <string name="Durazno">durazno</string>
+    <string name="Cereza">cereza</string>
+    <string name="Fresa">fresa</string>
+    <string name="Kiwi">kiwi</string>
+    <string name="Lechuga">lechuga</string>
+    <string name="Lima">lima</string>
+    <string name="Limon">limon</string>
+    <string name="Manzana">manzana</string>
+    <string name="Chile">chile</string>
+    <string name="Mora">mora</string>
+    <string name="Morrongo">morrongo</string>
+    <string name="Pera">pera</string>
+    <string name="Piña">pina</string>
+    <string name="Platano">platano</string>
+    <string name="Sandia">sandia</string>
+    <string name="Uva">uva</string>
+    <string name="Zanahoria">zanahoria</string>
+</resources>

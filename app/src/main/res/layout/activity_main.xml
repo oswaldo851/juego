@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="409dp"
+        android:layout_height="729dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <ImageButton
+                    android:id="@+id/calabaza"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/Calabaza"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/calabaza" />
+
+                <ImageButton
+                    android:id="@+id/elote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#F44336"
+                    android:contentDescription="@string/Elote"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/elote" />
+
+                <!-- Agrega más ImageButtons aquí -->
+
+                <ImageButton
+                    android:id="@+id/cebolla"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/Cebolla"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/cebolla" />
+
+                <ImageButton
+                    android:id="@+id/durazno"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#E91E63"
+                    android:contentDescription="@string/Durazno"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/durazno" />
+
+                <ImageButton
+                    android:id="@+id/cereza"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/Cereza"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/cereza" />
+
+                <ImageButton
+                    android:id="@+id/fresa"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#9C27B0"
+                    android:contentDescription="@string/Fresa"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/fresa" />
+
+                <ImageButton
+                    android:id="@+id/kiwi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/Kiwi"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/kiwi" />
+
+                <ImageButton
+                    android:id="@+id/lechuga"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#673AB7"
+                    android:contentDescription="@string/Lechuga"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/lechuga" />
+
+                <ImageButton
+                    android:id="@+id/lima"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/Lima"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/lima" />
+
+                <ImageButton
+                    android:id="@+id/limon"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#2196F3"
+                    android:contentDescription="@string/Limon"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/limon" />
+
+                <ImageButton
+                    android:id="@+id/manzana"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/Manzana"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/manzana" />
+
+                <ImageButton
+                    android:id="@+id/chile"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#FFEB3B"
+                    android:contentDescription="@string/Chile"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/chile" />
+
+                <ImageButton
+                    android:id="@+id/mora"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/Mora"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/mora" />
+
+                <ImageButton
+                    android:id="@+id/morrongo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#FFC107"
+                    android:contentDescription="@string/Morrongo"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/morrongo" />
+
+                <ImageButton
+                    android:id="@+id/pera"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/Pera"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/pera" />
+
+                <ImageButton
+                    android:id="@+id/pina"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#FF9800"
+                    android:contentDescription="@string/Piña"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/pina" />
+
+                <ImageButton
+                    android:id="@+id/platano"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/Platano"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/platano" />
+
+                <ImageButton
+                    android:id="@+id/sandia"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#00BCD4"
+                    android:contentDescription="@string/Sandia"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/sandia" />
+
+                <ImageButton
+                    android:id="@+id/uva"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/Uva"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/uva" />
+
+                <ImageButton
+                    android:id="@+id/zanahoria"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#4CAF50"
+                    android:contentDescription="@string/Zanahoria"
+                    android:onClick="seleccion"
+                    app:srcCompat="@mipmap/zanahoria" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+    </ScrollView>
+
+    <fragment
+        android:name="com.google.ar.sceneform.ux.ArFragment"
+        android:id="@+id/ux_fragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+    <ImageView
+        android:id="@+id/selectedFruitImage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:visibility="gone" />
+    <SurfaceView
+        android:id="@+id/modelSurfaceView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
